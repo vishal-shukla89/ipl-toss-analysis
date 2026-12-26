@@ -103,6 +103,6 @@ I used AI to help draft the README, review the notebook and suggest the binomial
 
 <div align="center">
 
-**Built by Vishal Shukla** · [LinkedIn]((https://www.linkedin.com/in/vishalashukla)) · [GitHub](https://github.com/vishal-shukla89)
+**Built by Vishal Shukla** · [LinkedIn](https://www.linkedin.com/in/vishalashukla) · [GitHub](https://github.com/vishal-shukla89)
 
 </div>
